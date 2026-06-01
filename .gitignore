@@ -1,0 +1,27 @@
+# python
+__pycache__/
+*.pyc
+*.pyo
+.venv/
+venv/
+env/
+.env
+
+# node
+node_modules/
+
+# generated data / output
+*.db
+tasks.json
+links.json
+expenses.csv
+prices.csv
+qr.png
+intruder.jpg
+*.log
+
+# os / editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
